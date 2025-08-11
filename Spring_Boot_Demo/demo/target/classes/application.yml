@@ -1,0 +1,10 @@
+server:
+  port: 8085
+
+app:
+  name: "Demo App"
+  version: "1.0.0"
+  features:
+    - login
+    - registration
+    - dashboard
